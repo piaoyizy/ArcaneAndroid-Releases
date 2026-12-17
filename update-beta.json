@@ -1,11 +1,11 @@
 {
   "packageName": "com.arcane.android",
   "abi": "arm64-v8a",
-  "versionCode": 284,
-  "versionName": "1.0.62-beta.7",
-  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-284/Arcane-arm64.apk",
-  "sha256": "70aaac5705e128cf2b6d3ad5338562267e384ad894c7822d4fa491a2c962489b",
-  "sizeBytes": 82773620,
+  "versionCode": 286,
+  "versionName": "1.0.62-beta.8",
+  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-286/Arcane-arm64.apk",
+  "sha256": "a4e7ba72f065ebd66b89f595d1a15039eabea0bf92641d87ef3fa4161b8a7c26",
+  "sizeBytes": 83006508,
   "notes": "- 修复已知BUG\n",
   "channel": "beta"
 }
